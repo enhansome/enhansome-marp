@@ -21,7 +21,7 @@
                 "open_issues": 21,
                 "owner": "marp-team",
                 "repo": "marp-cli",
-                "stars": 3953,
+                "stars": 3955,
                 "topics": [
                   "cli",
                   "deck",
@@ -50,7 +50,7 @@
                 "open_issues": 13,
                 "owner": "marp-team",
                 "repo": "marp-vscode",
-                "stars": 2104,
+                "stars": 2103,
                 "topics": [
                   "markdown",
                   "marp",
@@ -77,7 +77,7 @@
                 "open_issues": 11,
                 "owner": "marp-team",
                 "repo": "marp-core",
-                "stars": 1166,
+                "stars": 1167,
                 "topics": [
                   "deck",
                   "markdown",
@@ -143,7 +143,7 @@
                     "open_issues": 26,
                     "owner": "marp-team",
                     "repo": "marpit",
-                    "stars": 1400,
+                    "stars": 1401,
                     "topics": [
                       "deck",
                       "framework",
@@ -294,7 +294,7 @@
             "open_issues": 11,
             "owner": "marp-team",
             "repo": "marp-core",
-            "stars": 1166,
+            "stars": 1167,
             "topics": [
               "deck",
               "markdown",
@@ -323,7 +323,7 @@
                 "open_issues": 41,
                 "owner": "favourhong",
                 "repo": "Awesome-Marp",
-                "stars": 1064,
+                "stars": 1063,
                 "topics": [
                   "css",
                   "education",
@@ -599,7 +599,7 @@
             "open_issues": 23,
             "owner": "markdown-it",
             "repo": "markdown-it",
-            "stars": 22066,
+            "stars": 22070,
             "topics": [
               "commonmark",
               "javascript",
@@ -777,7 +777,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:43:08.088Z",
+    "last_updated": "2026-11-28T21:44:41.651Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome things related to Marp",
@@ -789,7 +789,7 @@
       "open_issues": 0,
       "owner": "marp-team",
       "repo": "awesome-marp",
-      "stars": 529,
+      "stars": 530,
       "topics": [
         "awesome",
         "awesome-list",
