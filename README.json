@@ -50,7 +50,7 @@
                 "open_issues": 13,
                 "owner": "marp-team",
                 "repo": "marp-vscode",
-                "stars": 2103,
+                "stars": 2104,
                 "topics": [
                   "markdown",
                   "marp",
@@ -109,7 +109,7 @@
                     "open_issues": 1,
                     "owner": "marp-team",
                     "repo": "marp",
-                    "stars": 12797,
+                    "stars": 12803,
                     "topics": [
                       "deck",
                       "markdown",
@@ -177,7 +177,7 @@
                 "id": 82206054,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T16:21:15Z",
+                "last_commit": "2026-11-29T03:02:21Z",
                 "open_issues": 89,
                 "owner": "growilabs",
                 "repo": "growi",
@@ -596,10 +596,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-10-23T18:32:33Z",
-            "open_issues": 23,
+            "open_issues": 20,
             "owner": "markdown-it",
             "repo": "markdown-it",
-            "stars": 22070,
+            "stars": 22072,
             "topics": [
               "commonmark",
               "javascript",
@@ -777,7 +777,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T21:44:41.651Z",
+    "last_updated": "2026-11-29T21:45:51.865Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome things related to Marp",
