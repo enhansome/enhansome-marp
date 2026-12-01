@@ -21,7 +21,7 @@
                 "open_issues": 21,
                 "owner": "marp-team",
                 "repo": "marp-cli",
-                "stars": 3955,
+                "stars": 3953,
                 "topics": [
                   "cli",
                   "deck",
@@ -50,7 +50,7 @@
                 "open_issues": 13,
                 "owner": "marp-team",
                 "repo": "marp-vscode",
-                "stars": 2104,
+                "stars": 2105,
                 "topics": [
                   "markdown",
                   "marp",
@@ -77,7 +77,7 @@
                 "open_issues": 11,
                 "owner": "marp-team",
                 "repo": "marp-core",
-                "stars": 1167,
+                "stars": 1168,
                 "topics": [
                   "deck",
                   "markdown",
@@ -109,7 +109,7 @@
                     "open_issues": 1,
                     "owner": "marp-team",
                     "repo": "marp",
-                    "stars": 12803,
+                    "stars": 12805,
                     "topics": [
                       "deck",
                       "markdown",
@@ -177,11 +177,11 @@
                 "id": 82206054,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-29T03:02:21Z",
-                "open_issues": 89,
+                "last_commit": "2026-12-01T04:14:06Z",
+                "open_issues": 91,
                 "owner": "growilabs",
                 "repo": "growi",
-                "stars": 1479,
+                "stars": 1480,
                 "topics": [
                   "ai",
                   "docker",
@@ -294,7 +294,7 @@
             "open_issues": 11,
             "owner": "marp-team",
             "repo": "marp-core",
-            "stars": 1167,
+            "stars": 1168,
             "topics": [
               "deck",
               "markdown",
@@ -599,7 +599,7 @@
             "open_issues": 20,
             "owner": "markdown-it",
             "repo": "markdown-it",
-            "stars": 22072,
+            "stars": 22074,
             "topics": [
               "commonmark",
               "javascript",
@@ -777,7 +777,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T21:45:51.865Z",
+    "last_updated": "2026-12-01T04:42:54.540Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome things related to Marp",
@@ -789,7 +789,7 @@
       "open_issues": 0,
       "owner": "marp-team",
       "repo": "awesome-marp",
-      "stars": 530,
+      "stars": 531,
       "topics": [
         "awesome",
         "awesome-list",
